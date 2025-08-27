@@ -93,7 +93,8 @@ function Sidenav({ isOpen }) {
       <h1 className="text-2xl text-white font-bold">
         <i className="text-4xl text-[#6556CD] ri-tv-fill mr-2"></i>
         <span className="font-serif text-4xl">
-          L<span className="font-sans">ux</span>
+          CineVerse
+          <span className="font-sans"></span>
         </span>
       </h1>
       <nav className="flex flex-col text-zinc-400 text-xl gap-3">
