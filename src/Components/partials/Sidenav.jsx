@@ -92,8 +92,8 @@ function Sidenav({ isOpen }) {
     >
       <h1 className="text-2xl text-white font-bold">
         <i className="text-4xl text-[#6556CD] ri-tv-fill mr-2"></i>
-        <span className="font-serif text-4xl">
-          CineVerse
+        <span className="font-serif text-3xl whitespace-nowrap">
+          Popcorn-Box
           <span className="font-sans"></span>
         </span>
       </h1>

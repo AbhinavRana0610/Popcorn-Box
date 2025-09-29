@@ -8,7 +8,7 @@ const ContactUs = () => {
       {/* Header */}
       {/* <header className="bg-gradient-to-r from-black via-gray-900 to-black py-6 shadow-lg">
         <div className=" flex flex-col  mx-auto px-4 border">
-          <h1 className="text-4xl font-bold text-red-600">CineVerse</h1>
+          <h1 className="text-4xl font-bold text-red-600">Popcorn-Box</h1>
           <p className="text-lg text-gray-300">
             Your Ultimate Entertainment Hub
           </p>
@@ -22,8 +22,8 @@ const ContactUs = () => {
             className="text-2xl hover:text-[#6556CD] ri-arrow-left-line p-3"
           ></i>
           <div className="flex flex-col items-center mx-auto px-4">
-            <h1 className="font-serif text-3xl md:text-5xl lg:text-6xl xl:text-6xl font-bold text-red-600 transition duration-300 hover:scale-110">
-              CineVerse
+            <h1 className="font-serif text-3xl md:text-4xl lg:text-5xl xl:text-5xl font-bold text-red-600 transition duration-300 hover:scale-110 whitespace-nowrap">
+              Popcorn-Box
             </h1>
             <p className="text-base md:text-xl text-gray-300">
               Your Ultimate Entertainment Hub
@@ -104,11 +104,11 @@ const ContactUs = () => {
       <footer className="bg-gray-900 py-8 mt-16">
         <div className="container mx-auto px-4 text-center">
           <p className="text-gray-400">
-            &copy; 2025 <strong className="font-semibold">CineVerse</strong>.
+            &copy; 2025 <strong className="font-semibold">Popcorn-Box</strong>.
             All Rights Reserved.
           </p>
           <p className="text-gray-400 mt-2">
-            Made with ❤️ by the CineVerse Team
+            Made with ❤️ by the Popcorn-Box Team
           </p>
         </div>
       </footer>

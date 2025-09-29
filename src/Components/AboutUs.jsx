@@ -39,8 +39,8 @@ const AboutUs = () => {
             className="text-2xl hover:text-[#6556CD] ri-arrow-left-line p-3"
           ></i>
           <div className="flex flex-col items-center mx-auto px-4">
-            <h1 className="font-serif text-3xl md:text-5xl lg:text-6xl xl:text-6xl font-bold text-red-600 transition duration-300 hover:scale-110">
-              CineVerse
+            <h1 className="font-serif text-3xl md:text-4xl lg:text-5xl xl:text-5xl font-bold text-red-600 transition duration-300 hover:scale-110 whitespace-nowrap">
+              Popcorn-Box
             </h1>
             <p className="text-base md:text-xl text-gray-300">
               Your Ultimate Entertainment Hub
@@ -66,7 +66,7 @@ const AboutUs = () => {
               Our Mission
             </h3>
             <p className="text-base md:text-lg text-gray-300 mb-6">
-              At <strong className="font-semibold">CineVerse</strong>, we aim to
+              At <strong className="font-semibold">Popcorn-Box</strong>, we aim to
               bring the magic of storytelling to your fingertips. With a vast
               library of movies, TV shows, and web series, we ensure you never
               run out of options.
@@ -132,11 +132,11 @@ const AboutUs = () => {
       <footer className="bg-gray-900 py-8 mt-16">
         <div className="container mx-auto px-4 text-center">
           <p className="text-gray-400">
-            &copy; 2025 <strong className="font-semibold">CineVerse</strong>.
+            &copy; 2025 <strong className="font-semibold">Popcorn-Box</strong>.
             All Rights Reserved.
           </p>
           <p className="text-gray-400 mt-2">
-            Made with ❤️ by the CineVerse Team
+            Made with ❤️ by the Popcorn-Box Team
           </p>
         </div>
       </footer>
